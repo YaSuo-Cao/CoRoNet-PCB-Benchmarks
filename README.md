@@ -28,23 +28,18 @@ This repository provides all **34 real-world multi-layer PCB benchmarks** evalua
 | 6-Layer | 5 | 45–254 / 561 | 105–591 / 1,436 | 58–337 / 875 |
 | **Total** | **34** | **7–254 / 1,907** | **14–591 / 4,781** | **7–337 / 2,867** |
 
-See [`SOURCES.md`](SOURCES.md) and [`manifest.json`](manifest.json) for per-board statistics, SHA-256 checksums, upstream repositories, commit hashes, and licenses.
-
 ## Repository Structure
 
 ```text
 CoRoNet-PCB-Benchmarks/
 ├── README.md                  # Benchmark overview and evaluation instructions
-├── SOURCES.md                 # Per-board provenance, attribution, and licensing table
-├── LICENSE                    # MIT License (scripts, metadata, and documentation)
-├── manifest.json              # Machine-readable metadata & SHA-256 checksums for all 34 boards
+├── LICENSE                    # MIT License
 ├── boards/
 │   ├── kicad_pcb/             # 34 KiCad 9.0.1 unrouted boards (.unrouted.kicad_pcb)
 │   ├── specctra_dsn/          # 34 Specctra DSN files (.dsn)
 │   └── kicad5_pcb/            # 34 KiCad 5.1.2 minimal boards (.kicad5.kicad_pcb)
-├── scripts/
-│   └── kicad_prep.py          # Unified KiCad 9.0.1 preprocessing, route import, and DRC evaluation
-└── LICENSES/                  # Verbatim upstream license texts where provided
+└── scripts/
+    └── kicad_prep.py          # Unified KiCad 9.0.1 preprocessing, route import, and DRC evaluation
 ```
 
 ## Usage & Unified KiCad 9.0.1 DRC Verification
@@ -92,15 +87,14 @@ python3 scripts/kicad_prep.py prep \
 
 Each evaluation command prints a JSON summary containing wirelength (`wirelength_mm`), via count (`vias`), remaining unconnected connections (`unconnected_items`), and routing-related copper DRC violations (`routing_copper_violations`).
 
-## Attribution & Licensing
+## License
 
-- **Scripts, manifest, and documentation** in this repository are licensed under the [MIT License](LICENSE).
-- **Preprocessed PCB files** in `boards/` originate from public EDA benchmarks (`PCBBenchmarks`, ASP-DAC 2021) and third-party open-source hardware repositories on GitHub. Each board retains its original copyright and upstream license; full provenance, commit hashes, and preserved license texts are documented in [`SOURCES.md`](SOURCES.md) and [`LICENSES/`](LICENSES/).
-- These preprocessed routing inputs are shared solely for non-commercial academic benchmarking and reproducible research. Copyright holders who wish to adjust attribution or request removal of any board may open an issue or contact `caojianhao@nudt.edu.cn`.
+- **Scripts and documentation** in this repository are released under the [MIT License](LICENSE).
+- **Preprocessed PCB files** in `boards/` originate from public EDA benchmarks (`PCBBenchmarks`, ASP-DAC 2021) and open-source hardware repositories, and are redistributed solely for non-commercial academic benchmarking and reproducible research. Copyright holders who wish to adjust attribution or request removal of any board may open an issue or contact `caojianhao@nudt.edu.cn`.
 
 ## Citation
 
-If you use this benchmark suite in your research, please cite our paper and the relevant upstream benchmark sources listed in [`SOURCES.md`](SOURCES.md):
+If you use this benchmark suite in your research, please cite:
 
 ```bibtex
 @misc{coronet_pcb_benchmarks,

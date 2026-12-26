@@ -23,9 +23,8 @@ SOFTWARE.
 ---
 
 THIRD-PARTY BENCHMARK FILES NOTICE:
-This MIT License applies strictly to the preprocessing/evaluation scripts,
-metadata (`manifest.json`), and documentation (`README.md`, `SOURCES.md`)
-authored for this repository. Individual preprocessed PCB files under
-`boards/` are derived from third-party public EDA benchmarks and open-source
-hardware repositories, and remain governed by their respective upstream
-licenses and copyright holders as documented in `SOURCES.md` and `LICENSES/`.
+This MIT License applies strictly to the preprocessing/evaluation scripts and
+documentation authored for this repository. Individual preprocessed PCB files
+under `boards/` are derived from third-party public EDA benchmarks and
+open-source hardware repositories, and remain governed by their respective
+upstream licenses and copyright holders.
