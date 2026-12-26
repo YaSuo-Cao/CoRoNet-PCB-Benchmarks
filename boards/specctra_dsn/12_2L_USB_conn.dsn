@@ -1,0 +1,170 @@
+(pcb /tmp/suite_planB/prep/12_2L_USB_conn/12_2L_USB_conn.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "9.0.1-9.0.1-0~ubuntu24.04.1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  107422 -90252.6  107764 -90294.1  108099 -90376.6  108421 -90498.7
+            108726 -90658.8  109009 -90854.5  109267 -91082.9  109496 -91340.7
+            109691 -91624.2  109851 -91929.3  109973 -92251.3  110056 -92585.8
+            110097 -92927.8  110100 -93100  110100 -107900  110097 -108072
+            110056 -108414  109973 -108749  109851 -109071  109691 -109376
+            109496 -109659  109267 -109917  109009 -110146  108726 -110341
+            108421 -110501  108099 -110623  107764 -110706  107422 -110747
+            107250 -110750  88300 -110750  88300 -90250  107250 -90250  107422 -90252.6)
+    )
+    (keepout "" (polygon signal 0  100821 -96002.2  100668 -96037.2  100526 -96105.4  100403 -96203.5
+            100305 -96326.4  100237 -96468.1  100202 -96621.4  100200 -96700
+            100200 -104300  100202 -104379  100237 -104532  100305 -104674
+            100403 -104797  100526 -104895  100668 -104963  100821 -104998
+            100900 -105000  102800 -105000  102879 -104998  103032 -104963
+            103174 -104895  103297 -104797  103395 -104674  103463 -104532
+            103498 -104379  103500 -104300  103500 -100500  103500 -96700
+            103498 -96621.4  103463 -96468.1  103395 -96326.4  103297 -96203.5
+            103174 -96105.4  103032 -96037.2  102879 -96002.2  102800 -96000
+            100900 -96000  100821 -96002.2))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component otter:pad_1_2
+      (place J11 105900.000000 -110000.000000 front 90.000000 (PN Conn_01x01))
+      (place J10 105900.000000 -108500.000000 front 90.000000 (PN Conn_01x01))
+      (place J9 105900.000000 -107000.000000 front 90.000000 (PN Conn_01x01))
+      (place J8 105900.000000 -103400.000000 front 90.000000 (PN Conn_01x01))
+      (place J7 105900.000000 -101900.000000 front 90.000000 (PN Conn_01x01))
+      (place J6 105900.000000 -100400.000000 front 90.000000 (PN Conn_01x01))
+    )
+    (component otter:pad_0.75_3
+      (place J5 105900.000000 -98800.000000 front 90.000000 (PN Conn_01x01))
+      (place J4 105900.000000 -97550.000000 front 90.000000 (PN Conn_01x01))
+    )
+    (component otter:pad_1.5_3
+      (place J3 105900.000000 -93300.000000 front 90.000000 (PN Conn_01x01))
+      (place J2 105900.000000 -91300.000000 front 90.000000 (PN Conn_01x01))
+    )
+    (component Connector_PinHeader_2.00mm:PinHeader_1x10_P2.00mm_Vertical
+      (place J1 91000.000000 -100500.000000 front 180.000000 (PN Conn_01x10))
+    )
+  )
+  (library
+    (image otter:pad_1_2
+      (pin Rect[T]Pad_1000.000000x3000.000000_um 1 0 0)
+    )
+    (image otter:pad_0.75_3
+      (pin Rect[T]Pad_750.000000x3000.000000_um 1 0 0)
+    )
+    (image otter:pad_1.5_3
+      (pin Rect[T]Pad_1500.000000x3000.000000_um 1 0 0)
+    )
+    (image Connector_PinHeader_2.00mm:PinHeader_1x10_P2.00mm_Vertical
+      (outline (path signal 100  -500 10000  1000 10000))
+      (outline (path signal 100  1000 10000  1000 -10000))
+      (outline (path signal 100  1000 -10000  -1000 -10000))
+      (outline (path signal 100  -1000 -10000  -1000 9500))
+      (outline (path signal 100  -1000 9500  -500 10000))
+      (outline (path signal 120  -1060 -10060  1060 -10060))
+      (outline (path signal 120  -1060 8000  -1060 -10060))
+      (outline (path signal 120  1060 8000  1060 -10060))
+      (outline (path signal 120  -1060 8000  1060 8000))
+      (outline (path signal 120  -1060 9000  -1060 10060))
+      (outline (path signal 120  -1060 10060  0 10060))
+      (outline (path signal 50  -1500 10500  -1500 -10500))
+      (outline (path signal 50  -1500 -10500  1500 -10500))
+      (outline (path signal 50  1500 -10500  1500 10500))
+      (outline (path signal 50  1500 10500  -1500 10500))
+      (pin Rect[A]Pad_1350.000000x1350.000000_um 1 0 9000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 2 0 7000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 3 0 5000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 4 0 3000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 5 0 1000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 6 0 -1000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 7 0 -3000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 8 0 -5000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 9 0 -7000)
+      (pin Oval[A]Pad_1350.000000x1350.000000_um 10 0 -9000)
+    )
+    (padstack Oval[A]Pad_1350.000000x1350.000000_um
+      (shape (path F.Cu 1350  0 0  0 0))
+      (shape (path B.Cu 1350  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_750.000000x3000.000000_um
+      (shape (rect F.Cu -375 -1500 375 1500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x3000.000000_um
+      (shape (rect F.Cu -500 -1500 500 1500))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1350.000000x1350.000000_um
+      (shape (rect F.Cu -675 -675 675 675))
+      (shape (rect B.Cu -675 -675 675 675))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1500.000000x3000.000000_um
+      (shape (rect F.Cu -750 -1500 750 1500))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net SW2
+      (pins J11-1 J1-3)
+    )
+    (net SW1
+      (pins J10-1 J1-7)
+    )
+    (net INT_N
+      (pins J8-1 J1-8)
+    )
+    (net SDA
+      (pins J7-1 J1-1)
+    )
+    (net SCL
+      (pins J6-1 J1-2)
+    )
+    (net USB_N
+      (pins J5-1 J1-4)
+    )
+    (net USB_P
+      (pins J4-1 J1-5)
+    )
+    (class kicad_default +3V3 GND INT_N SCL SDA SW1 SW2 USB_N USB_P VBUS
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

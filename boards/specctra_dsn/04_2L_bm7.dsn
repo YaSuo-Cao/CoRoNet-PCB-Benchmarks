@@ -1,0 +1,148 @@
+(pcb /tmp/suite_planB/prep/04_2L_bm7/04_2L_bm7.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "9.0.1-9.0.1-0~ubuntu24.04.1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer Top
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer Bottom
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  158750 -111938  138252 -111938  138252 -98069.4  158750 -98069.4
+            158750 -111938)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 304.8)
+      (clearance 152.4)
+      (clearance 38.1 (type smd_smd))
+    )
+  )
+  (placement
+    (component imu:C0805
+      (place U1 149606.000000 -100863.400000 front -90.000000)
+      (place U2 151866.600000 -100863.400000 front -90.000000)
+      (place U3 140563.600000 -105232.200000 front 90.000000)
+      (place U4 142798.800000 -100685.600000 front 180.000000)
+    )
+    (component "imu:LGA-24"
+      (place U5 145059.400000 -105206.800000 front -90.000000)
+    )
+    (component imu:R0805
+      (place U6 149479.000000 -108610.400000 front -90.000000)
+      (place U7 151739.600000 -108585.000000 front -90.000000)
+    )
+    (component "imu:MA04-1"
+      (place U8 156083.000000 -104902.000000 front 90.000000)
+    )
+  )
+  (library
+    (image imu:C0805
+      (pin Rect[T]Pad_1300.000000x1500.000000_um 2 950 0)
+      (pin Rect[T]Pad_1300.000000x1500.000000_um 1 -950 0)
+    )
+    (image "imu:LGA-24"
+      (pin Rect[T]Pad_290.000000x1208.000000_um 24 -1250 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um 23 -750 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um 22 -250 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um 21 250 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um 20 750 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um 19 1250 2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 18 2129 1250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 17 2129 750)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 16 2129 250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 15 2129 -250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 14 2129 -750)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 270) 13 2129 -1250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 12 1250 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 11 750 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 10 250 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 9 -250 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 8 -750 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 180) 7 -1250 -2129)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 6 -2129 -1250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 5 -2129 -750)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 4 -2129 -250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 3 -2129 250)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 2 -2129 750)
+      (pin Rect[T]Pad_290.000000x1208.000000_um (rotate 90) 1 -2129 1250)
+    )
+    (image imu:R0805
+      (pin Rect[T]Pad_1300.000000x1500.000000_um 2 850 0)
+      (pin Rect[T]Pad_1300.000000x1500.000000_um 1 -850 0)
+    )
+    (image "imu:MA04-1"
+      (pin Oval[A]Pad_3048.000000x1524.000000_um (rotate 90) 1 -3810 0)
+      (pin Oval[A]Pad_3048.000000x1524.000000_um (rotate 90) 2 -1270 0)
+      (pin Oval[A]Pad_3048.000000x1524.000000_um (rotate 90) 3 1270 0)
+      (pin Oval[A]Pad_3048.000000x1524.000000_um (rotate 90) 4 3810 0)
+    )
+    (padstack Oval[A]Pad_3048.000000x1524.000000_um
+      (shape (path Top 1524  -762 0  762 0))
+      (shape (path Bottom 1524  -762 0  762 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_290.000000x1208.000000_um
+      (shape (rect Top -145 -604 145 604))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1300.000000x1500.000000_um
+      (shape (rect Top -650 -750 650 750))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle Top 800))
+      (shape (circle Bottom 800))
+      (attach off)
+    )
+  )
+  (network
+    (net /SDA
+      (pins U5-24 U8-3)
+    )
+    (net /SCL
+      (pins U5-21 U8-2)
+    )
+    (net "Net-(R2-Pad1)"
+      (pins U5-20 U7-1)
+    )
+    (net "Net-(R1-Pad1)"
+      (pins U5-19 U6-1)
+    )
+    (net "Net-(C1-Pad1)"
+      (pins U3-1 U5-9)
+    )
+    (net "Net-(C1-Pad2)"
+      (pins U3-2 U5-8)
+    )
+    (net "Net-(C2-Pad2)"
+      (pins U4-2 U5-7)
+    )
+    (class kicad_default /SCL /SDA GND "Net-(C1-Pad1)" "Net-(C1-Pad2)" "Net-(C2-Pad2)"
+      "Net-(R1-Pad1)" "Net-(R2-Pad1)" "Net-(U1-Pad1)" "Net-(U1-Pad10)" "Net-(U1-Pad11)"
+      "Net-(U1-Pad12)" "Net-(U1-Pad13)" "Net-(U1-Pad14)" VDD
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 304.8)
+        (clearance 152.4)
+      )
+    )
+  )
+  (wiring
+  )
+)

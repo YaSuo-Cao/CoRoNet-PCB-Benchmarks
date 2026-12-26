@@ -1,0 +1,889 @@
+[
+  {
+    "id": "01_2L_bm1",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 93,
+    "signal_pads": 208,
+    "connections": 115,
+    "power_nets_filtered": 6,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm1",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/01_2L_bm1.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/01_2L_bm1.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/01_2L_bm1.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "75f746d032a9b66443c3dd610708893e011250742e4e184adbc179f7f10bf340",
+      "specctra_dsn": "a852aece885d947c094b7a15aa3b2a151ae22aa4d8d7ed1d99326f549cec54a3",
+      "kicad5_pcb": "0d9b0cc2cff7eac3e97df461bbfb6663dbf1402877e7b30a862e2bf45011ebec"
+    }
+  },
+  {
+    "id": "02_2L_bm2",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 13,
+    "signal_pads": 32,
+    "connections": 19,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 1,
+    "source_repo": "KiCad-Benchmark/bm2",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/02_2L_bm2.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/02_2L_bm2.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/02_2L_bm2.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "44cff2019dfc68d6066109b6c76954397d1dc6d1708dd6b4614e500e159990b6",
+      "specctra_dsn": "013dce0d9dc0034999c92716c0088672b158b2605738bb296ae9b92bff58ea29",
+      "kicad5_pcb": "dadb930cd4f02abad98fac92a7f4ac09fe63a67aa88d8eb7239c02f9072cf7f7"
+    }
+  },
+  {
+    "id": "03_2L_bm6",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 49,
+    "signal_pads": 107,
+    "connections": 58,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm6",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/03_2L_bm6.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/03_2L_bm6.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/03_2L_bm6.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "4ce2f24e35053a7ac841184952c6738127101a2b294d3387724e24889abfec5f",
+      "specctra_dsn": "0d6cbc21602ad4a8724dd43fcd13465d51fca12a80a6693ff6a9d2a7b37749e8",
+      "kicad5_pcb": "3bce52ee8e810e57b49608423f42b29529e92a3c3ae3d5dd46923d96c46496c6"
+    }
+  },
+  {
+    "id": "04_2L_bm7",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 7,
+    "signal_pads": 14,
+    "connections": 7,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm7",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/04_2L_bm7.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/04_2L_bm7.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/04_2L_bm7.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "4ba1339bc82e9ef6451df44787eb5153e639af4eb773851628f11b87556739ab",
+      "specctra_dsn": "5bf5a359cb0d6a17d8604a000adbfccb8f26ed6d0e63b47733d8c30eb17b6701",
+      "kicad5_pcb": "76ee8e000739db080df6fc9bd4f453469cde7b3cb053a89187de93a532205183"
+    }
+  },
+  {
+    "id": "05_2L_bm8",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 56,
+    "signal_pads": 134,
+    "connections": 78,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm8",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/05_2L_bm8.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/05_2L_bm8.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/05_2L_bm8.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "e1092b1cd6067bb0e3ed280dcd9f675d4ab5539688dcbd16e94ff81bf07a6a00",
+      "specctra_dsn": "1bd5c4d03e7ac4e53104b2fe978888764fabd18b647a95a8674c6e8c6d2f225f",
+      "kicad5_pcb": "6acb21a09a98142c85789213e29532180df6e6c905577bced8c8fdaeee41ec33"
+    }
+  },
+  {
+    "id": "06_2L_bm11",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 47,
+    "signal_pads": 116,
+    "connections": 69,
+    "power_nets_filtered": 4,
+    "baseline_copper_drc": 30,
+    "source_repo": "KiCad-Benchmark/bm11",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/06_2L_bm11.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/06_2L_bm11.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/06_2L_bm11.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "83fc20ea4c6af05682d698e765460e8103482a918eec0b55a2cd642ec9ddb4aa",
+      "specctra_dsn": "0a980f27e28bf2381216f049f1f1ef7af3695df4fa156ddaa85fa811bedc9cbd",
+      "kicad5_pcb": "c49d08ec1509606888dd7653107ae4738881c300111edf3a5be643bed0db9d11"
+    }
+  },
+  {
+    "id": "07_2L_d1",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 34,
+    "signal_pads": 80,
+    "connections": 46,
+    "power_nets_filtered": 5,
+    "baseline_copper_drc": 4,
+    "source_repo": "KiCad-Benchmark/d1",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/07_2L_d1.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/07_2L_d1.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/07_2L_d1.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "47815dd7460bc88024752c2f287a46816e363a1d972f7cb357bf1f4e96961c53",
+      "specctra_dsn": "0a9b9eb9cac302111abc9c8d9d0a3d29938b1f8666460a9f33df282b07a7d905",
+      "kicad5_pcb": "f6e03e67783f6619f61c45c12b227cfbf4eed3b6ce627ac4c93d4081f31c55b1"
+    }
+  },
+  {
+    "id": "08_2L_d3",
+    "layers": 2,
+    "group": "legacy_2L",
+    "signal_nets": 48,
+    "signal_pads": 96,
+    "connections": 48,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 48,
+    "source_repo": "KiCad-Benchmark/d3",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/08_2L_d3.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/08_2L_d3.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/08_2L_d3.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "6109f0d1de132f80adf7e47a9426a73e2470be9655d66790233df6f753c334e5",
+      "specctra_dsn": "bdc2ed4596e9977c7246f0d27bfd5f08d1dda3d4ede5da035217961039663232",
+      "kicad5_pcb": "e9b66fcadf8ad0d0e5dec897a49c4cc5c926ca3df2e8d740e78aa1e1c2ef92e0"
+    }
+  },
+  {
+    "id": "09_2L_OtterIron_PRO_Top",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 21,
+    "signal_pads": 56,
+    "connections": 35,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 22,
+    "source_repo": "Jana-Marie/Otter-Iron-PRO",
+    "source_url": "https://github.com/Jana-Marie/Otter-Iron-PRO",
+    "source_commit": "fd52f94682d82a665bf0999d0716a02f51a80012",
+    "license": "Unspecified (see upstream)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/09_2L_OtterIron_PRO_Top.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/09_2L_OtterIron_PRO_Top.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/09_2L_OtterIron_PRO_Top.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "8360e51c0913b699fe5f58b0a514b1f90836397ca7f48f51d28b3df0b39f24bd",
+      "specctra_dsn": "ed7c8c7213a66da7d1fa94dc901ad531ae60ea627054dfaa8fd7ac75b23071fb",
+      "kicad5_pcb": "d690c64f690eaf7265dee4cc1a8d2242b59b5a2e275073e110a3555960c7d73d"
+    }
+  },
+  {
+    "id": "10_2L_OtterIron_PRO_Bot",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 30,
+    "signal_pads": 83,
+    "connections": 53,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 0,
+    "source_repo": "Jana-Marie/Otter-Iron-PRO",
+    "source_url": "https://github.com/Jana-Marie/Otter-Iron-PRO",
+    "source_commit": "fd52f94682d82a665bf0999d0716a02f51a80012",
+    "license": "Unspecified (see upstream)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/10_2L_OtterIron_PRO_Bot.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/10_2L_OtterIron_PRO_Bot.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/10_2L_OtterIron_PRO_Bot.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "f9c16fd12aa42c131fc44557d6998d02c646f7ece0cdafa0d8f6fe44eca1fd40",
+      "specctra_dsn": "73fd6647a06c63f1728a169b948cf4720d31f6e585b88c7f587c6cfa36798745",
+      "kicad5_pcb": "10605aa7f2d044b46996a2a029ecab134212f112b448172546f6f233f807bd8e"
+    }
+  },
+  {
+    "id": "11_2L_OtterIron_Devkit",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 44,
+    "signal_pads": 120,
+    "connections": 76,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 14,
+    "source_repo": "Jana-Marie/Otter-Iron-PRO",
+    "source_url": "https://github.com/Jana-Marie/Otter-Iron-PRO",
+    "source_commit": "fd52f94682d82a665bf0999d0716a02f51a80012",
+    "license": "Unspecified (see upstream)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/11_2L_OtterIron_Devkit.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/11_2L_OtterIron_Devkit.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/11_2L_OtterIron_Devkit.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "c00fa588db07dc4eca95660d76207269fcafdb04c542c3539bef827aa363d795",
+      "specctra_dsn": "7f55b8a80ff2e7e95a5e45c7232134c7bf64a0fc92c14fb8e453385f9e96fbc5",
+      "kicad5_pcb": "ece9010bac95e1ae76bb29d71c79f0d831f87483b8bf219f5f5a58ad68731e7e"
+    }
+  },
+  {
+    "id": "12_2L_USB_conn",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 7,
+    "signal_pads": 14,
+    "connections": 7,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 2,
+    "source_repo": "Jana-Marie/Otter-Iron-PRO",
+    "source_url": "https://github.com/Jana-Marie/Otter-Iron-PRO",
+    "source_commit": "fd52f94682d82a665bf0999d0716a02f51a80012",
+    "license": "Unspecified (see upstream)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/12_2L_USB_conn.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/12_2L_USB_conn.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/12_2L_USB_conn.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "dc1282abb799c0767da0cfb2d847d5c95106c8fccc7bd7ff3f647ef4d234ff9a",
+      "specctra_dsn": "ee2de8b39de399275a04747b28b13e7314c924e3cc27685d10d05bf2ad25832a",
+      "kicad5_pcb": "c3bdb914fe40f92a523fdf56098dc9571a9af564fa372cf3f9c846db0a2ed327"
+    }
+  },
+  {
+    "id": "13_2L_jlink_tagConnect_v4",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 18,
+    "signal_pads": 51,
+    "connections": 33,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 0,
+    "source_repo": "Fescron/universal-jlink-adapter",
+    "source_url": "https://github.com/Fescron/universal-jlink-adapter",
+    "source_commit": "2e174e3fc65dc63f5dc62cfd29754c79c5e05926",
+    "license": "CERN-OHL-1.2",
+    "license_files": [
+      "LICENSES/Fescron__universal-jlink-adapter/0_LICENCE.md"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/13_2L_jlink_tagConnect_v4.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/13_2L_jlink_tagConnect_v4.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/13_2L_jlink_tagConnect_v4.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "6c4e354d1bd382a94d249eecbe3ba72b89aa27f44a62114cd512e155a41449cb",
+      "specctra_dsn": "6ff7236fb57b3de9eb2d932a1255b5af0c88fae12bdf5f7040e4e85dabd74d8e",
+      "kicad5_pcb": "89cbf4b2cfa6299a7b62caccf39bf1fa0a39159baea2c75359313fa3efb71428"
+    }
+  },
+  {
+    "id": "14_2L_Hydra_Base",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 9,
+    "signal_pads": 20,
+    "connections": 11,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 0,
+    "source_repo": "Hydra-Designs/project-hydra-meshtastic-pcb",
+    "source_url": "https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb",
+    "source_commit": "3ff34b532b74792a773c70989041756519516835",
+    "license": "GPL-3.0",
+    "license_files": [
+      "LICENSES/Hydra-Designs__project-hydra-meshtastic-pcb/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/14_2L_Hydra_Base.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/14_2L_Hydra_Base.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/14_2L_Hydra_Base.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "0b27f3e57de6141996c4fcabe5f1617e4d910abccfb1a78f45ec9e2c33fdbd0d",
+      "specctra_dsn": "e3b549c3c9361a9342905c2f698dcaefb26f9b568ad0290b3e5f7560f3e7822b",
+      "kicad5_pcb": "50e40fa5d0da1975d6f767e0bb5e10983c90028c918166dc6f24036c080c395c"
+    }
+  },
+  {
+    "id": "15_2L_meshtastic_diy",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 43,
+    "signal_pads": 102,
+    "connections": 59,
+    "power_nets_filtered": 6,
+    "baseline_copper_drc": 5,
+    "source_repo": "Hydra-Designs/project-hydra-meshtastic-pcb",
+    "source_url": "https://github.com/Hydra-Designs/project-hydra-meshtastic-pcb",
+    "source_commit": "3ff34b532b74792a773c70989041756519516835",
+    "license": "GPL-3.0",
+    "license_files": [
+      "LICENSES/Hydra-Designs__project-hydra-meshtastic-pcb/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/15_2L_meshtastic_diy.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/15_2L_meshtastic_diy.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/15_2L_meshtastic_diy.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "3a49af4842be4a8b799e0e6e2198c0fe36b9cec258bbac6f9ebf5ea83fdae655",
+      "specctra_dsn": "fdf1b4c6986364b88820dd81bd07da1dcba71415f91459d6fbe6525f578d68e2",
+      "kicad5_pcb": "d10c59b0dc0b3af895c192cebac0e4227a53be01cf5797a80e43021cb78bf3dd"
+    }
+  },
+  {
+    "id": "16_2L_tomu",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 18,
+    "signal_pads": 39,
+    "connections": 19,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 10,
+    "source_repo": "im-tomu/tomu-hardware",
+    "source_url": "https://github.com/im-tomu/tomu-hardware",
+    "source_commit": "82dee8e32ebf79712f4e99fa3542675b8a289a3f",
+    "license": "CC-BY-SA-4.0",
+    "license_files": [
+      "LICENSES/im-tomu__tomu-hardware/0_LICENSE",
+      "LICENSES/im-tomu__tomu-hardware/1_LICENSE.CC-BY-SA",
+      "LICENSES/im-tomu__tomu-hardware/2_LICENSE.TAPR"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/16_2L_tomu.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/16_2L_tomu.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/16_2L_tomu.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "e486f9229816f7af512254547379358d652bfb176cee55beabddf5071a4f8fff",
+      "specctra_dsn": "7497c115dd5451fbba35dfd0f961d214cd1771d86cc361f42719f2ca83fcd015",
+      "kicad5_pcb": "c354fa8ca23a3ba58edeb24fada3369b316a68b8f2c0ebbc7bbe3652a89d3433"
+    }
+  },
+  {
+    "id": "17_2L_Mini_Env_Sensor",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 13,
+    "signal_pads": 37,
+    "connections": 24,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 0,
+    "source_repo": "MbFredys/PCB-Mini-Environmental-Sensor",
+    "source_url": "https://github.com/MbFredys/PCB-Mini-Environmental-Sensor",
+    "source_commit": "2066cfccaf9175812ac58f30f8d5b0e9ccc67c56",
+    "license": "CERN-OHL-W-2.0",
+    "license_files": [
+      "LICENSES/MbFredys__PCB-Mini-Environmental-Sensor/0_COPYING",
+      "LICENSES/MbFredys__PCB-Mini-Environmental-Sensor/1_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/17_2L_Mini_Env_Sensor.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/17_2L_Mini_Env_Sensor.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/17_2L_Mini_Env_Sensor.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "060e760f522a518953d034085ac8ef3af296bb9368094f9954e8157936d2697f",
+      "specctra_dsn": "e28925bb0dbd222182ea7f12ace0406a6ad596f970c4813c1885bef439a8deb0",
+      "kicad5_pcb": "e9731457320b6f74fcea9a80f320c3c99b9cc3629bd14f22db436c3cc2a2f62e"
+    }
+  },
+  {
+    "id": "18_2L_sduino_uno",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 48,
+    "signal_pads": 153,
+    "connections": 105,
+    "power_nets_filtered": 6,
+    "baseline_copper_drc": 4,
+    "source_repo": "roybaer/sduino_uno",
+    "source_url": "https://github.com/roybaer/sduino_uno",
+    "source_commit": "18932220d2399d10414cfd8f896c8f8f0d7bf2ca",
+    "license": "Unspecified (see upstream)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/18_2L_sduino_uno.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/18_2L_sduino_uno.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/18_2L_sduino_uno.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "7bcf81adf19fcc07781852772fe558ea6938a5df5a11ca5411f30a1828594e0e",
+      "specctra_dsn": "2efabf9bbc220fa53b5275aabd79cb8e7e39ff7eef005a1c6046bc388b6556b8",
+      "kicad5_pcb": "bbed38b49873634dbf8356fb1c4f0382f0f563a4f96865a6a404d83c1f6199d6"
+    }
+  },
+  {
+    "id": "19_2L_cmio",
+    "layers": 2,
+    "group": "holdout_2L",
+    "signal_nets": 68,
+    "signal_pads": 149,
+    "connections": 81,
+    "power_nets_filtered": 6,
+    "baseline_copper_drc": 6,
+    "source_repo": "deltabeard/cmio",
+    "source_url": "https://github.com/deltabeard/cmio",
+    "source_commit": "7d47aa9f54e4f345e6a5527440451624717d9723",
+    "license": "TAPR-OHL-1.0",
+    "license_files": [
+      "LICENSES/deltabeard__cmio/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/19_2L_cmio.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/19_2L_cmio.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/19_2L_cmio.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "3031b31ed265b939eed78a4e5aebae7b5ffde6745be7bc1f0f663dfc54f508fc",
+      "specctra_dsn": "d31c23c9f36fc4ca64dbd834a2b8fd8a06fa73fb66671cd78051aebcb95ec894",
+      "kicad5_pcb": "2782a342e21e835e31db838e3ebd5e430ec44cab39137e36dda2119eb4fced14"
+    }
+  },
+  {
+    "id": "20_2L_GB_MBCTEST",
+    "layers": 2,
+    "group": "large_2L",
+    "signal_nets": 90,
+    "signal_pads": 216,
+    "connections": 126,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 0,
+    "source_repo": "Gekkio/gb-hardware",
+    "source_url": "https://github.com/Gekkio/gb-hardware",
+    "source_commit": "b5ade559bd988fd6c4f5941615d4d6d79dec9098",
+    "license": "CC-BY-4.0",
+    "license_files": [
+      "LICENSES/Gekkio__gb-hardware/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/20_2L_GB_MBCTEST.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/20_2L_GB_MBCTEST.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/20_2L_GB_MBCTEST.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "09753b303e266f5a328f95a648c26632c9244c978c58ec89af59fe455c165cc1",
+      "specctra_dsn": "f502acbfab733fbe3d7467f8f438f0299e55ade64fd3d4c4309baab97f845630",
+      "kicad5_pcb": "59ade21c15df21e2e5dc707058e0d9a88e0c7462d98bb0c38d484a90d44d3122"
+    }
+  },
+  {
+    "id": "21_2L_DonConIO",
+    "layers": 2,
+    "group": "large_2L",
+    "signal_nets": 56,
+    "signal_pads": 158,
+    "connections": 102,
+    "power_nets_filtered": 5,
+    "baseline_copper_drc": 0,
+    "source_repo": "ravinrabbid/DonCon2040",
+    "source_url": "https://github.com/ravinrabbid/DonCon2040",
+    "source_commit": "f6edcc2edcf1ff30bb5ebe515b26a70f7afb1d83",
+    "license": "MIT",
+    "license_files": [
+      "LICENSES/ravinrabbid__DonCon2040/0_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/1_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/2_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/3_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/4_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/5_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/6_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/7_LICENSE",
+      "LICENSES/ravinrabbid__DonCon2040/8_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/21_2L_DonConIO.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/21_2L_DonConIO.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/21_2L_DonConIO.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "7dad8f81dcc7f7e02dcbfac148a39ae8b0105a5ec8d81c530c77005944a6edea",
+      "specctra_dsn": "bb33930498347c6891af664ee4db338aa71c22cd89cc870f878bb5d983d410ec",
+      "kicad5_pcb": "2cf551af8e97ee5131751dbf1097f8dcb68bea96e695c5666d029be75d862c86"
+    }
+  },
+  {
+    "id": "22_4L_bm9",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 58,
+    "signal_pads": 149,
+    "connections": 91,
+    "power_nets_filtered": 5,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm9",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/22_4L_bm9.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/22_4L_bm9.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/22_4L_bm9.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "1b19ce251eba220740b8ff4185d8d0acc422082eac9baff43a94d01e75d13783",
+      "specctra_dsn": "d81b5c635fc6094e6963757e2ce72d44e5610925bd92bdb9d0338aaee4b8f5f4",
+      "kicad5_pcb": "00ae5ef35fadee598a331d9d9a542fc87ee0b90b048b6e96a6a7318716167326"
+    }
+  },
+  {
+    "id": "23_4L_bm10",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 31,
+    "signal_pads": 91,
+    "connections": 60,
+    "power_nets_filtered": 4,
+    "baseline_copper_drc": 0,
+    "source_repo": "KiCad-Benchmark/bm10",
+    "source_url": "https://github.com/aspdac-submission-pcb-layout/",
+    "source_commit": null,
+    "license": "Public EDA benchmark (ASP-DAC 2021 / PCBBenchmarks)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/23_4L_bm10.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/23_4L_bm10.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/23_4L_bm10.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "1c9516015c4ab9784210eb476fd0602ecb83b488f8c564e37d66e205a5506ddb",
+      "specctra_dsn": "cd0b965aafcd8bc40f527e2e8cbd517b5049e6a5f05fbf67c305e5522688d10e",
+      "kicad5_pcb": "742f8024f8dc76f51756a29673568a9e0a4b92c17080ca77a4b16f2096f7324d"
+    }
+  },
+  {
+    "id": "24_4L_STM32F103C8T6",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 45,
+    "signal_pads": 99,
+    "connections": 54,
+    "power_nets_filtered": 3,
+    "baseline_copper_drc": 4,
+    "source_repo": "Legacy/STM32F103C8T6",
+    "source_url": "https://oshwlab.com",
+    "source_commit": null,
+    "license": "Open-source reference board (OSHWLab/JLCEDA)",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/24_4L_STM32F103C8T6.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/24_4L_STM32F103C8T6.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/24_4L_STM32F103C8T6.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "96d14fd2687bffa828320b6394960644b6df643ed9f8c3ae76b1d5be9dbb6b09",
+      "specctra_dsn": "9bcef9b4748fa958d999f22da2ae3c3d40672aeca3f8f000b4022283cc424f7b",
+      "kicad5_pcb": "9bc8019a5d4cbf472b3aa233f7b3937833a3157e07470eff480e5b28c7d8ee5f"
+    }
+  },
+  {
+    "id": "25_4L_i2c_moist_sensor",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 14,
+    "signal_pads": 45,
+    "connections": 31,
+    "power_nets_filtered": 2,
+    "baseline_copper_drc": 0,
+    "source_repo": "Miceuz/i2c-moisture-sensor",
+    "source_url": "https://github.com/Miceuz/i2c-moisture-sensor",
+    "source_commit": "c687328d2fdbe45b1b6c9d6b92627460e9f3167d",
+    "license": "Apache-2.0",
+    "license_files": [
+      "LICENSES/Miceuz__i2c-moisture-sensor/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/25_4L_i2c_moist_sensor.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/25_4L_i2c_moist_sensor.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/25_4L_i2c_moist_sensor.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "a9855355dd513863f9b6c3dd6c4635cacc031b3cb1242b7ae6a8cb52ba36d213",
+      "specctra_dsn": "664cd2c39b6562ef10c8c32604e5d865e16e3154190eb61e9106413e55be560b",
+      "kicad5_pcb": "f014aa5148458a95cc6d794b88d17e0a82947e6a42cf90a8c1778cab35c2244e"
+    }
+  },
+  {
+    "id": "26_4L_soleil",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 25,
+    "signal_pads": 87,
+    "connections": 62,
+    "power_nets_filtered": 8,
+    "baseline_copper_drc": 76,
+    "source_repo": "protolux-electronics/soleil_hardware",
+    "source_url": "https://github.com/protolux-electronics/soleil_hardware",
+    "source_commit": "8c7c922c1e5248b8808cf1ac2964644eca952a06",
+    "license": "CERN-OHL-P-2.0",
+    "license_files": [
+      "LICENSES/protolux-electronics__soleil_hardware/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/26_4L_soleil.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/26_4L_soleil.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/26_4L_soleil.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "3a494cb33b1aeb76f429e83b89602fc81f37be2ab1b0ca6e7c142f3f3f495135",
+      "specctra_dsn": "527b188a18f9bdae3144f6a7ac7d3e4c04560c27cb043b816f741a60a5d753ca",
+      "kicad5_pcb": "262a8ea4763d8e09cd35988c4fe2259c4d25eaebd49a64207334bb489b21eff7"
+    }
+  },
+  {
+    "id": "27_4L_bitaxeUltra",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 45,
+    "signal_pads": 138,
+    "connections": 91,
+    "power_nets_filtered": 16,
+    "baseline_copper_drc": 18,
+    "source_repo": "skot/bitaxe",
+    "source_url": "https://github.com/skot/bitaxe",
+    "source_commit": "942bbd97aab09b12d826c6e82c64f3fb91246c4c",
+    "license": "CERN-OHL-S-2.0",
+    "license_files": [
+      "LICENSES/skot__bitaxe/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/27_4L_bitaxeUltra.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/27_4L_bitaxeUltra.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/27_4L_bitaxeUltra.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "f336f745999a25f21c131af80c505aff5bf9f69408782fee486bfd41fee5f921",
+      "specctra_dsn": "e5b0776eda68c827bdc4f560473b245d251b8e30a03308e834c1e318e0801d2e",
+      "kicad5_pcb": "468dfafb5da66f81f796e800adeceede09f74d3b2aa9f77bec132ad421f57422"
+    }
+  },
+  {
+    "id": "28_4L_GB_LIVE32",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 74,
+    "signal_pads": 192,
+    "connections": 115,
+    "power_nets_filtered": 5,
+    "baseline_copper_drc": 0,
+    "source_repo": "Gekkio/gb-hardware",
+    "source_url": "https://github.com/Gekkio/gb-hardware",
+    "source_commit": "b5ade559bd988fd6c4f5941615d4d6d79dec9098",
+    "license": "CC-BY-4.0",
+    "license_files": [
+      "LICENSES/Gekkio__gb-hardware/0_LICENSE"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/28_4L_GB_LIVE32.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/28_4L_GB_LIVE32.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/28_4L_GB_LIVE32.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "dc310c5af4d27f75b312ea386a99ba7c1a8e8bfb6b3ff6f13519de2c8390520c",
+      "specctra_dsn": "12bae1a0b0c7701557f28da790bef9688f2cad1c57aeeaa39acbb3b7b7ae8ac7",
+      "kicad5_pcb": "4a0b907b65951cd5f9cbedbddada75317229377aa5f7db8b5cc46b3cabe97a94"
+    }
+  },
+  {
+    "id": "29_4L_dut_hub",
+    "layers": 4,
+    "group": "multi_4L",
+    "signal_nets": 242,
+    "signal_pads": 559,
+    "connections": 317,
+    "power_nets_filtered": 7,
+    "baseline_copper_drc": 0,
+    "source_repo": "Netlist-Studio/dut_hub_hw",
+    "source_url": "https://github.com/Netlist-Studio/dut_hub_hw",
+    "source_commit": "a732fee79a309b819f0040111594ae8a0498714c",
+    "license": "CERN-OHL-S-2.0",
+    "license_files": [
+      "LICENSES/Netlist-Studio__dut_hub_hw/0_LICENSE.txt"
+    ],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/29_4L_dut_hub.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/29_4L_dut_hub.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/29_4L_dut_hub.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "87e1bdbdf8c24aa2dc353d658229ed1263bc41817a94c22c9cccb84b996e1ff4",
+      "specctra_dsn": "cd462021391e09e6500126de44e5d440ef2dd87511e70ad51e2a0390e446661d",
+      "kicad5_pcb": "4bd933e1f2d129541ce521cbdbe49defbd5119e8634b35bcd1534ed7e46c4ee8"
+    }
+  },
+  {
+    "id": "30_6L_USB_to_GB_Ethernet",
+    "layers": 6,
+    "group": "multi_6L",
+    "signal_nets": 45,
+    "signal_pads": 116,
+    "connections": 71,
+    "power_nets_filtered": 11,
+    "baseline_copper_drc": 25,
+    "source_repo": "Recepkoca/USB_to_GB_Ethernet",
+    "source_url": "https://github.com/Recepkoca/USB_to_GB_Ethernet",
+    "source_commit": null,
+    "license": "See upstream repository",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/30_6L_USB_to_GB_Ethernet.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/30_6L_USB_to_GB_Ethernet.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/30_6L_USB_to_GB_Ethernet.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "15cf769ce13a2c6ce9ac13bef9d72c1dce53dc78a7230bdafa9637991464b274",
+      "specctra_dsn": "bab7946fc82057dee0dcc9a67f4f8371504df1d19ee28100a73316c92b9f1ddb",
+      "kicad5_pcb": "04f88a0d67ff7fff942ce846224eeadcb4f8ea994ba05b7f7046c35b2bdee890"
+    }
+  },
+  {
+    "id": "31_6L_fuel_cell_monitor",
+    "layers": 6,
+    "group": "multi_6L",
+    "signal_nets": 46,
+    "signal_pads": 125,
+    "connections": 79,
+    "power_nets_filtered": 8,
+    "baseline_copper_drc": 0,
+    "source_repo": "SamirPatel333/fuel-cell-monitoring-pcb",
+    "source_url": "https://github.com/SamirPatel333/fuel-cell-monitoring-pcb",
+    "source_commit": null,
+    "license": "See upstream repository",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/31_6L_fuel_cell_monitor.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/31_6L_fuel_cell_monitor.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/31_6L_fuel_cell_monitor.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "4e18520778ee4bc92fb0957c3f89ff454f129934a9027e4db61d91a19f281eb4",
+      "specctra_dsn": "2bea2f3d85be6dc34ee2133798ca49c595d0b36ef4b4c91790efa79d4d39cb87",
+      "kicad5_pcb": "3fbabb6af0e0cae5b81e437ed1ec5c2f1d174b846e594c4f2f5814df4af4f8df"
+    }
+  },
+  {
+    "id": "32_6L_CM4_Edge_AI_Carrier",
+    "layers": 6,
+    "group": "multi_6L",
+    "signal_nets": 47,
+    "signal_pads": 105,
+    "connections": 58,
+    "power_nets_filtered": 4,
+    "baseline_copper_drc": 8,
+    "source_repo": "shyver/CM4-Edge-AI-Carrier",
+    "source_url": "https://github.com/shyver/CM4-Edge-AI-Carrier",
+    "source_commit": null,
+    "license": "See upstream repository",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/32_6L_CM4_Edge_AI_Carrier.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/32_6L_CM4_Edge_AI_Carrier.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/32_6L_CM4_Edge_AI_Carrier.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "3591d2033145fd6a29a0fdae6e0dc98ff1b6bac698b71507bfbdfaad2cc44d7b",
+      "specctra_dsn": "59cc091d471c0ec7921f6fc5502ec98c95e8b70a88e5c5cf5efd9252c2ffc4ad",
+      "kicad5_pcb": "0c5e55052fe6d12e741a390c4536071477e5f0add5c2bc3790b78476ef602e88"
+    }
+  },
+  {
+    "id": "33_6L_holter_ecg",
+    "layers": 6,
+    "group": "multi_6L",
+    "signal_nets": 169,
+    "signal_pads": 499,
+    "connections": 330,
+    "power_nets_filtered": 7,
+    "baseline_copper_drc": 2,
+    "source_repo": "shriram-m/12-lead-holter-ecg",
+    "source_url": "https://github.com/shriram-m/12-lead-holter-ecg",
+    "source_commit": null,
+    "license": "See upstream repository",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/33_6L_holter_ecg.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/33_6L_holter_ecg.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/33_6L_holter_ecg.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "24c56f2777a320a95673d9c4882c54e71a47544e9fa66b3b3a7e7bf59ea39ad9",
+      "specctra_dsn": "be5ca91182632b27621893ad20128468f2ee3800957d6470d56ec54d27a9e41d",
+      "kicad5_pcb": "b5306ffa5ac703d07b23d55d1325176396e69cf4154413b2297ec28be765588d"
+    }
+  },
+  {
+    "id": "34_6L_spartan6_saturn",
+    "layers": 6,
+    "group": "multi_6L",
+    "signal_nets": 254,
+    "signal_pads": 591,
+    "connections": 337,
+    "power_nets_filtered": 6,
+    "baseline_copper_drc": 90,
+    "source_repo": "frontcover/spartan6-6layer",
+    "source_url": "https://github.com/frontcover/spartan6-6layer",
+    "source_commit": null,
+    "license": "See upstream repository",
+    "license_files": [],
+    "files": {
+      "kicad_pcb": "boards/kicad_pcb/34_6L_spartan6_saturn.unrouted.kicad_pcb",
+      "specctra_dsn": "boards/specctra_dsn/34_6L_spartan6_saturn.dsn",
+      "kicad5_pcb": "boards/kicad5_pcb/34_6L_spartan6_saturn.kicad5.kicad_pcb"
+    },
+    "sha256": {
+      "kicad_pcb": "97cc0560f8c00ed9c04155182582b5826fc8d980932f2c6f3ec7d6b39a8c5144",
+      "specctra_dsn": "3ca794d01ef592850d3c76ff8b663aaeb298cff44387702f8504b7e2c53bcb9b",
+      "kicad5_pcb": "c8c33262017b53816871d57ee99fe915ce6ad92b9bb100c8f6e23409814a4281"
+    }
+  }
+]

@@ -1,0 +1,896 @@
+(pcb /tmp/suite_planB/prep/24_4L_STM32F103C8T6/24_4L_STM32F103C8T6.dsn
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "9.0.1-9.0.1-0~ubuntu24.04.1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer "Top Layer"
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer GND
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer POWER
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer "Bottom Layer"
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  163012 -85971.4  163178 -86009.5  163333 -86083.8  163467 -86190.5
+            163573 -86324.3  163648 -86478.5  163686 -86645.4  163688 -86731
+            163688 -129238  163686 -129324  163648 -129490  163573 -129645
+            163467 -129779  163333 -129885  163178 -129960  163012 -129998
+            162926 -130000  127493 -130000  127407 -129998  127241 -129960
+            127086 -129885  126952 -129779  126846 -129645  126771 -129490
+            126733 -129324  126731 -129238  126731 -86731  126733 -86645.4
+            126771 -86478.5  126846 -86324.3  126952 -86190.5  127086 -86083.8
+            127241 -86009.5  127407 -85971.4  127493 -85969  162926 -85969
+            163012 -85971.4)
+    )
+    (via "Via[0-3]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_6P-P2.54-V-F-R2-C3-S2.54"
+      (place H11 130406.500000 -114036.000000 front 90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603"
+      (place C9 153528.000000 -119370.000000 front 180.000000)
+      (place C10 134478.000000 -110894.000000 front 180.000000)
+      (place C11 137145.000000 -110861.000000 front 180.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603"
+      (place R18 145908.000000 -120513.000000 front 90.000000)
+      (place R19 144257.000000 -120513.000000 front 90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::1"
+      (place C8 154798.000000 -101590.000000 front 0.000000)
+      (place C6 139197.500000 -101336.000000 front 0.000000)
+      (place C5 148702.000000 -94097.000000 front 45.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:CRYSTAL-SMD_L11.5-W4.8-LS12.7"
+      (place X3 146860.500000 -114160.500000 front 180.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::2"
+      (place C18 130227.500000 -124196.000000 front 0.000000)
+      (place C15 141717.000000 -110734.000000 front 0.000000)
+      (place C17 130287.000000 -122037.000000 front 0.000000)
+      (place C16 130287.000000 -120283.500000 front 0.000000)
+      (place C19 130227.500000 -125974.000000 front 0.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_6P-P2.54-V-F-R2-C3-S2.54::1"
+      (place H5 138669.000000 -91176.000000 front 135.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:TYPE-C-SMD_TYPE-C-6P"
+      (place USB1 145009.500000 -125406.000000 front 0.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::3"
+      (place C14 151802.000000 -110350.500000 front 180.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR-1"
+      (place U3 135875.000000 -120827.000000 front -90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:LED0603-RD"
+      (place 电源指示灯 134424.000000 -127244.000000 front 0.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::1"
+      (place R6 142225.000000 -89017.000000 front 135.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::2"
+      (place R5 139050.000000 -102733.000000 front 180.000000)
+      (place R7 143495.000000 -93462.000000 front -135.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:SW-SMD_L3.9-W3.0-P4.45"
+      (place RST 152766.000000 -125209.500000 front 90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_4P-P2.54-V-M"
+      (place H1 149972.000000 -89398.000000 front 0.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::3"
+      (place R4 153528.000000 -120767.000000 front 0.000000)
+      (place R20 134470.000000 -128254.000000 front 0.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_12P-P2.54-V-M-R2-C6-S2.54"
+      (place H8 130033.000000 -99939.000000 front -90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:LED0603-RD::1"
+      (place LED2 139050.000000 -103876.000000 front 180.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:FC-135R_L3.2-W1.5"
+      (place X4 136383.000000 -113274.000000 front 180.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+      (place STM32F103C8T6 146978.000000 -101782.000000 front -45.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::4"
+      (place C7 148067.000000 -108575.000000 front -45.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_18P-P2.54-V-F-R2-C9-S2.54-1"
+      (place H6 160132.000000 -100754.500000 front -90.000000)
+    )
+    (component "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::4"
+      (place R17 146860.500000 -110607.000000 front 180.000000)
+    )
+  )
+  (library
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_6P-P2.54-V-F-R2-C3-S2.54"
+      (outline (path signal 254  4040 2540  4040 -2540))
+      (outline (path signal 254  -4040 2540  4040 2540))
+      (outline (path signal 254  -4040 2540  -4040 -2540))
+      (outline (path signal 254  -1270 7  -1270 -2540))
+      (outline (path signal 254  -4040 7  -1270 7))
+      (outline (path signal 254  -4040 -2540  4040 -2540))
+      (outline (path signal 51  4010 2500  4010 -2500))
+      (outline (path signal 51  -4010 2500  4010 2500))
+      (outline (path signal 51  4010 -2500  -4010 -2500))
+      (outline (path signal 51  -4010 -2500  -4010 2500))
+      (pin Rect[A]Pad_1700.000000x1600.000000_um 1 -2540 -1270)
+      (pin Round[A]Pad_1600.000000_um 2 -2540 1270)
+      (pin Round[A]Pad_1600.000000_um 3 0 -1270)
+      (pin Round[A]Pad_1600.000000_um 4 0 1270)
+      (pin Round[A]Pad_1600.000000_um 5 2540 -1270)
+      (pin Round[A]Pad_1600.000000_um 6 2540 1270)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603"
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  -800 400  800 400))
+      (pin Rect[T]Pad_800.000000x900.000000_um 1 -700 0)
+      (pin Rect[T]Pad_800.000000x900.000000_um 2 700 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603"
+      (outline (path signal 152.5  1385 660.5  426 660.5))
+      (outline (path signal 152.5  -1385 660.5  -426 660.5))
+      (outline (path signal 152.5  1385 -660.5  1385 660.5))
+      (outline (path signal 152.5  426 -660.5  1385 -660.5))
+      (outline (path signal 152.5  -426 -660.5  -1385 -660.5))
+      (outline (path signal 152.5  -1385 -660.5  -1385 660.5))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (pin Rect[T]Pad_806.500000x864.000000_um 1 -753.5 0)
+      (pin Rect[T]Pad_806.500000x864.000000_um 2 753.5 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::1"
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (pin Rect[T]Pad_800.000000x900.000000_um 1 -700 0)
+      (pin Rect[T]Pad_800.000000x900.000000_um 2 700 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:CRYSTAL-SMD_L11.5-W4.8-LS12.7"
+      (outline (path signal 254  5700 -2400  -5700 -2400))
+      (outline (path signal 254  5700 -1650  5700 -2400))
+      (outline (path signal 254  5700 1650  5700 2400))
+      (outline (path signal 254  5700 2400  -5700 2400))
+      (outline (path signal 254  -5700 -2400  -5700 -1650))
+      (outline (path signal 254  -5700 2400  -5700 1650))
+      (outline (path signal 51  5750 -2400  -5750 -2400))
+      (outline (path signal 51  5750 2400  5750 -2400))
+      (outline (path signal 51  -5750 -2400  -5750 2400))
+      (outline (path signal 51  -5750 2400  5750 2400))
+      (pin Rect[T]Pad_5500.000000x2000.000000_um 1 -4450 0)
+      (pin Rect[T]Pad_5500.000000x2000.000000_um 2 4450 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::2"
+      (outline (path signal 254  -1405.5 405.5  -1405.5 -394.5))
+      (outline (path signal 254  -295.5 715.5  -1095.5 715.5))
+      (outline (path signal 254  -295.5 -704  -1095.5 -704))
+      (outline (path signal 254  280.5 709.5  1080 709.5))
+      (outline (path signal 254  280.5 -710  1080 -710))
+      (outline (path signal 254  1390 400  1390 -400.5))
+      (outline (path signal 0  -1095.5 840.06  -1070.72 840.06  -1024.94 821.097  -989.903 786.057
+            -970.94 740.276  -970.94 690.724  -989.903 644.943  -1024.94 609.903
+            -1070.72 590.94  -1095.5 590.94  -1095.5 588.5  -1165.53 574.57
+            -1224.9 534.901  -1264.57 475.531  -1278.5 405.5  -1280.94 405.5
+            -1280.94 380.724  -1299.9 334.943  -1334.94 299.903  -1380.72 280.94
+            -1430.28 280.94  -1476.06 299.903  -1511.1 334.943  -1530.06 380.724
+            -1530.06 405.5  -1532.5 405.5  -1530.06 424.035  -1530.06 430.276
+            -1528.86 433.185  -1517.61 518.604  -1473.95 624  -1404.51 714.506
+            -1314 783.953  -1208.6 827.61  -1123.18 838.856  -1120.28 840.06
+            -1114.03 840.06  -1095.5 842.5))
+      (outline (path signal 0  -1334.94 -288.903  -1299.9 -323.943  -1280.94 -369.724  -1280.94 -394.157
+            -1278.5 -394.151  -1264.42 -464.114  -1224.69 -523.401  -1165.34 -563.031
+            -1095.36 -577  -1095.36 -579.44  -1070.72 -579.44  -1024.94 -598.403
+            -989.903 -633.443  -970.94 -679.224  -970.94 -728.776  -989.903 -774.557
+            -1024.94 -809.597  -1070.72 -828.56  -1095.64 -828.56  -1095.64 -831
+            -1114.06 -828.56  -1120.28 -828.56  -1123.2 -827.349  -1208.55 -816.042
+            -1313.76 -772.44  -1404.15 -703.151  -1473.59 -612.874  -1517.36 -507.73
+            -1528.82 -422.265  -1530.06 -419.276  -1530.06 -413.033  -1532.5 -394.849
+            -1530.06 -394.842  -1530.06 -369.724  -1511.1 -323.943  -1476.06 -288.903
+            -1430.28 -269.94  -1380.72 -269.94))
+      (outline (path signal 0  1098.56 834.06  1104.78 834.06  1107.7 832.85  1193.05 821.543
+            1298.26 777.941  1388.65 708.652  1458.09 618.374  1501.86 513.229
+            1513.32 427.768  1514.56 424.776  1514.56 418.528  1517 400.348
+            1514.56 400.342  1514.56 375.224  1495.6 329.443  1460.56 294.403
+            1414.78 275.44  1365.22 275.44  1319.44 294.403  1284.4 329.443
+            1265.44 375.224  1265.44 399.659  1263 399.652  1248.92 469.615
+            1209.19 528.902  1149.84 568.532  1079.86 582.5  1079.86 584.94
+            1055.22 584.94  1009.44 603.903  974.403 638.943  955.44 684.724
+            955.44 734.276  974.403 780.057  1009.44 815.097  1055.22 834.06
+            1080.14 834.06  1080.14 836.5))
+      (outline (path signal 0  1460.56 -294.403  1495.6 -329.443  1514.56 -375.224  1514.56 -400
+            1517 -400  1514.56 -418.534  1514.56 -424.776  1513.36 -427.684
+            1502.11 -513.104  1458.45 -618.5  1389.01 -709.006  1298.5 -778.453
+            1193.1 -822.11  1107.68 -833.355  1104.78 -834.56  1098.53 -834.56
+            1080 -837  1080 -834.56  1055.22 -834.56  1009.44 -815.597  974.403 -780.557
+            955.44 -734.776  955.44 -685.224  974.403 -639.443  1009.44 -604.403
+            1055.22 -585.44  1080 -585.44  1080 -583  1150.03 -569.07  1209.4 -529.401
+            1249.07 -470.031  1263 -400  1265.44 -400  1265.44 -375.224
+            1284.4 -329.443  1319.44 -294.403  1365.22 -275.44  1414.78 -275.44))
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (pin Rect[T]Pad_800.000000x900.000000_um 1 -700 0)
+      (pin Rect[T]Pad_800.000000x900.000000_um 2 700 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_6P-P2.54-V-F-R2-C3-S2.54::1"
+      (outline (path signal 254  4040 2540  4040 -2540))
+      (outline (path signal 254  -1270 7  -1270 -2540))
+      (outline (path signal 254  -4040 2540  4040 2540))
+      (outline (path signal 254  -4040 2540  -4040 -2540))
+      (outline (path signal 254  -4040 7  -1270 7))
+      (outline (path signal 254  -4040 -2540  4040 -2540))
+      (outline (path signal 51  4010 2500  4010 -2500))
+      (outline (path signal 51  4010 -2500  -4010 -2500))
+      (outline (path signal 51  -4010 2500  4010 2500))
+      (outline (path signal 51  -4010 -2500  -4010 2500))
+      (pin Rect[A]Pad_1700.000000x1600.000000_um 1 -2540 -1270)
+      (pin Round[A]Pad_1600.000000_um 2 -2540 1270)
+      (pin Round[A]Pad_1600.000000_um 3 0 -1270)
+      (pin Round[A]Pad_1600.000000_um 4 0 1270)
+      (pin Round[A]Pad_1600.000000_um 5 2540 -1270)
+      (pin Round[A]Pad_1600.000000_um 6 2540 1270)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:TYPE-C-SMD_TYPE-C-6P"
+      (outline (path signal 250  -4501 -3141  -4501 -4563))
+      (outline (path signal 250  -4501 -3163.5  -4501 -3141))
+      (outline (path signal 250  -4501 -4563  4501 -4563))
+      (outline (path signal 250  -4500 637.5  -4500 679.5))
+      (outline (path signal 250  -4500 637.5  -4500 -805))
+      (outline (path signal 250  -3541 2237.5  -3329 2237.5))
+      (outline (path signal 254  -2817.5 -3395.5  -2320 -894))
+      (outline (path signal 254  -2518 -2095  -2119 -2095))
+      (outline (path signal 254  -2342.5 -3395.5  -2817.5 -3395.5))
+      (outline (path signal 254  -2320 -894  -1019.5 -894))
+      (outline (path signal 254  -1941.5 -1295  -2342.5 -3395.5))
+      (outline (path signal 254  -1413 -1295  -1941.5 -1295))
+      (outline (path signal 254  -1218.5 -2095  -818.5 -2095))
+      (outline (path signal 254  -1019.5 -894  -519 -3395.5))
+      (outline (path signal 254  -1014.5 -3395.5  -1413 -1295))
+      (outline (path signal 250  -1010 437.5  1010 437.5))
+      (outline (path signal 250  -1000 837.5  -400 837.5))
+      (outline (path signal 250  -1000 437.5  -1000 837.5))
+      (outline (path signal 254  -519 -3395.5  -1014.5 -3395.5))
+      (outline (path signal 250  -400 837.5  -400 1037.5))
+      (outline (path signal 250  400 837.5  400 1037.5))
+      (outline (path signal 254  459 -3390.5  957 -888.5))
+      (outline (path signal 254  759 -2090  1157.5 -2090))
+      (outline (path signal 254  934 -3390.5  459 -3390.5))
+      (outline (path signal 254  957 -888.5  2257.5 -888.5))
+      (outline (path signal 250  1000 837.5  400 837.5))
+      (outline (path signal 250  1000 437.5  1000 837.5))
+      (outline (path signal 254  1335.5 -1290  934 -3390.5))
+      (outline (path signal 254  1863.5 -1290  1335.5 -1290))
+      (outline (path signal 254  2058 -2090  2458 -2090))
+      (outline (path signal 254  2257.5 -888.5  2758 -3390.5))
+      (outline (path signal 254  2262.5 -3390.5  1863.5 -1290))
+      (outline (path signal 254  2758 -3390.5  2262.5 -3390.5))
+      (outline (path signal 250  3329 2237.5  3541 2237.5))
+      (outline (path signal 250  4500 -762.5  4500 687.5))
+      (outline (path signal 250  4501 -4563  4501 -3163.5))
+      (outline (path signal 300  -2850 2437.5  -2867.18 2367.79  -2914.79 2314.05  -2981.92 2288.59
+            -3053.19 2297.25  -3112.28 2338.03  -3145.64 2401.6  -3145.64 2473.4
+            -3112.28 2536.97  -3053.19 2577.75  -2981.92 2586.41  -2914.79 2560.95
+            -2867.18 2507.21  -2850 2437.5))
+      (outline (path signal 51  -4470 2237.5  4470 2237.5))
+      (outline (path signal 51  -4470 -4562.5  -4470 2237.5))
+      (outline (path signal 51  4470 2237.5  4470 -4562.5))
+      (outline (path signal 51  4470 -4562.5  -4470 -4562.5))
+      (pin Oval[A]Pad_1100.000000x1900.000000_um 7 -4320 1837.5)
+      (pin Oval[A]Pad_1100.000000x1900.000000_um 7@1 -4320 -1962.5)
+      (pin Oval[A]Pad_1100.000000x1900.000000_um 7@2 4320 1837.5)
+      (pin Oval[A]Pad_1100.000000x1900.000000_um 7@3 4320 -1962.5)
+      (pin Rect[T]Pad_700.000000x1000.000000_um A5 -500 1962.5)
+      (pin Rect[T]Pad_700.000000x1000.000000_um A9 1500 1962.5)
+      (pin Rect[T]Pad_800.000000x1000.000000_um A12 2700 1962.5)
+      (pin Rect[T]Pad_700.000000x1000.000000_um B5 500 1962.5)
+      (pin Rect[T]Pad_700.000000x1000.000000_um B9 -1500 1962.5)
+      (pin Rect[T]Pad_800.000000x1000.000000_um B12 -2700 1962.5)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::3"
+      (outline (path signal 254  1390 400  1390 -400.5))
+      (outline (path signal 254  280.5 -710  1080 -710))
+      (outline (path signal 254  280.5 709.5  1080 709.5))
+      (outline (path signal 254  -295.5 -704  -1095.5 -704))
+      (outline (path signal 254  -295.5 715.5  -1095.5 715.5))
+      (outline (path signal 254  -1405.5 405.5  -1405.5 -394.5))
+      (outline (path signal 0  1080 -834.56  1055.22 -834.56  1009.44 -815.597  974.403 -780.557
+            955.44 -734.776  955.44 -685.224  974.403 -639.443  1009.44 -604.403
+            1055.22 -585.44  1080 -585.44  1080 -583  1150.03 -569.07  1209.4 -529.401
+            1249.07 -470.031  1263 -400  1265.44 -400  1265.44 -375.224
+            1284.4 -329.443  1319.44 -294.403  1365.22 -275.44  1414.78 -275.44
+            1460.56 -294.403  1495.6 -329.443  1514.56 -375.224  1514.56 -400
+            1517 -400  1514.56 -418.535  1514.56 -424.776  1513.36 -427.685
+            1502.11 -513.104  1458.45 -618.5  1389.01 -709.006  1298.5 -778.453
+            1193.1 -822.11  1107.68 -833.356  1104.78 -834.56  1098.53 -834.56
+            1080 -837))
+      (outline (path signal 0  1319.44 294.403  1284.4 329.443  1265.44 375.224  1265.44 399.658
+            1263 399.652  1248.92 469.615  1209.19 528.902  1149.84 568.532
+            1079.86 582.5  1079.86 584.94  1055.22 584.94  1009.44 603.903
+            974.403 638.943  955.44 684.724  955.44 734.276  974.403 780.057
+            1009.44 815.097  1055.22 834.06  1080.14 834.06  1080.14 836.5
+            1098.56 834.06  1104.78 834.06  1107.7 832.849  1193.05 821.543
+            1298.26 777.941  1388.65 708.652  1458.09 618.374  1501.86 513.229
+            1513.32 427.767  1514.56 424.776  1514.56 418.527  1517 400.348
+            1514.56 400.341  1514.56 375.224  1495.6 329.443  1460.56 294.403
+            1414.78 275.44  1365.22 275.44))
+      (outline (path signal 0  -1114.06 -828.56  -1120.28 -828.56  -1123.2 -827.35  -1208.55 -816.042
+            -1313.76 -772.44  -1404.15 -703.151  -1473.59 -612.874  -1517.36 -507.73
+            -1528.82 -422.266  -1530.06 -419.276  -1530.06 -413.034  -1532.5 -394.849
+            -1530.06 -394.843  -1530.06 -369.724  -1511.1 -323.943  -1476.06 -288.903
+            -1430.28 -269.94  -1380.72 -269.94  -1334.94 -288.903  -1299.9 -323.943
+            -1280.94 -369.724  -1280.94 -394.158  -1278.5 -394.151  -1264.42 -464.114
+            -1224.69 -523.401  -1165.34 -563.031  -1095.36 -577  -1095.36 -579.44
+            -1070.72 -579.44  -1024.94 -598.403  -989.903 -633.443  -970.94 -679.224
+            -970.94 -728.776  -989.903 -774.557  -1024.94 -809.597  -1070.72 -828.56
+            -1095.64 -828.56  -1095.64 -831))
+      (outline (path signal 0  -1476.06 299.903  -1511.1 334.943  -1530.06 380.724  -1530.06 405.5
+            -1532.5 405.5  -1530.06 424.034  -1530.06 430.276  -1528.86 433.184
+            -1517.61 518.604  -1473.95 624  -1404.51 714.506  -1314 783.953
+            -1208.6 827.61  -1123.18 838.855  -1120.28 840.06  -1114.03 840.06
+            -1095.5 842.5  -1095.5 840.06  -1070.72 840.06  -1024.94 821.097
+            -989.903 786.057  -970.94 740.276  -970.94 690.724  -989.903 644.943
+            -1024.94 609.903  -1070.72 590.94  -1095.5 590.94  -1095.5 588.5
+            -1165.53 574.57  -1224.9 534.901  -1264.57 475.531  -1278.5 405.5
+            -1280.94 405.5  -1280.94 380.724  -1299.9 334.943  -1334.94 299.903
+            -1380.72 280.94  -1430.28 280.94))
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  -800 400  800 400))
+      (pin Rect[T]Pad_800.000000x900.000000_um 1 -700 0)
+      (pin Rect[T]Pad_800.000000x900.000000_um 2 700 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:SOT-223-3_L6.5-W3.4-P2.30-LS7.0-BR-1"
+      (outline (path signal 152.5  -1571.5 -3326  -1571.5 3326))
+      (outline (path signal 152.5  1371.5 -3326  -1571.5 -3326))
+      (outline (path signal 152.5  -1571.5 3326  1371.5 3326))
+      (outline (path signal 152.5  1371.5 3326  1371.5 -3326))
+      (outline (path signal 500  4552 -1938  4642.13 -1954.85  4720.09 -2003.12  4775.34 -2076.29
+            4800.44 -2164.48  4791.98 -2255.78  4751.1 -2337.86  4683.35 -2399.63
+            4597.85 -2432.75  4506.15 -2432.75  4420.65 -2399.63  4352.9 -2337.86
+            4312.02 -2255.78  4303.56 -2164.48  4328.66 -2076.29  4383.91 -2003.12
+            4461.87 -1954.85  4552 -1938))
+      (outline (path signal 51  -1850 -3250  -1850 3250))
+      (outline (path signal 51  1650 -3250  -1850 -3250))
+      (outline (path signal 51  -1850 3250  1650 3250))
+      (outline (path signal 51  1650 3250  1650 -3250))
+      (pin Rect[T]Pad_2500.000000x1100.000000_um 1 2970 -2300)
+      (pin Rect[T]Pad_2340.000000x3600.000000_um 2 -2970 0)
+      (pin Rect[T]Pad_2500.000000x1100.000000_um 2@1 2970 0)
+      (pin Rect[T]Pad_2500.000000x1100.000000_um 3 2970 2300)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:LED0603-RD"
+      (outline (path signal 150  210.5 -323.5  -119.5 6.5))
+      (outline (path signal 150  220.5 356.5  220.5 346.5))
+      (outline (path signal 150  220.5 356.5  220.5 -323.5))
+      (outline (path signal 150  220.5 346.5  -119.5 6.5))
+      (outline (path signal 150  220.5 6.5  -119.5 6.5))
+      (outline (path signal 150  220.5 -323.5  210.5 -323.5))
+      (outline (path signal 51  -799.5 400  800.5 400))
+      (outline (path signal 51  -799.5 -400  -799.5 400))
+      (outline (path signal 51  800.5 400  800.5 -400))
+      (outline (path signal 51  800.5 -400  -799.5 -400))
+      (pin Rect[T]Pad_800.000000x800.000000_um (rotate 90) 1 -799.5 -3.5)
+      (pin Rect[T]Pad_800.000000x800.000000_um (rotate 90) 2 799.5 3.5)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::1"
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (pin Rect[T]Pad_806.500000x864.000000_um 1 -753.5 0)
+      (pin Rect[T]Pad_806.500000x864.000000_um 2 753.5 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::2"
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  -800 400  800 400))
+      (pin Rect[T]Pad_806.500000x864.000000_um 1 -753.5 0)
+      (pin Rect[T]Pad_806.500000x864.000000_um 2 753.5 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:SW-SMD_L3.9-W3.0-P4.45"
+      (outline (path signal 152.5  2026 1541  -2026 1541))
+      (outline (path signal 152.5  -2026 1541  -2026 883))
+      (outline (path signal 152.5  2026 -1541  -2026 -1541))
+      (outline (path signal 152.5  -2026 -1541  -2026 -883))
+      (outline (path signal 254  0 -900  -181.169 -881.577  -354.92 -827.062  -514.141 -738.687
+            -652.314 -620.07  -763.78 -476.068  -843.977 -312.575  -889.621 -136.285
+            -898.845 45.584  -871.269 225.587  -808.024 396.355  -711.698 550.895
+            -586.235 682.882  -436.772 786.912  -269.427 858.725  -91.051 895.382
+            91.051 895.382  269.427 858.725  436.772 786.912  586.235 682.882
+            711.698 550.895  808.024 396.355  871.269 225.587  898.845 45.584
+            889.621 -136.285  843.977 -312.575  763.78 -476.068  652.314 -620.07
+            514.141 -738.687  354.92 -827.062  181.169 -881.577  0 -900))
+      (outline (path signal 51  1950 1465  1950 -1465))
+      (outline (path signal 51  -1950 1465  1950 1465))
+      (outline (path signal 51  1950 -1465  -1950 -1465))
+      (outline (path signal 51  -1950 -1465  -1950 1465))
+      (pin Rect[T]Pad_1230.000000x1360.000000_um 1 -2185 0)
+      (pin Rect[T]Pad_1230.000000x1360.000000_um 2 2185 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_4P-P2.54-V-M"
+      (outline (path signal 254  -5291 1270  -5291 -1270))
+      (outline (path signal 254  -5291 1270  5291 1270))
+      (outline (path signal 254  -5291 -1270  5291 -1270))
+      (outline (path signal 254  -2517 1270  -2517 -1270))
+      (outline (path signal 254  5291 1270  5291 -1270))
+      (outline (path signal 51  -5080 1249.5  5080 1249.5))
+      (outline (path signal 51  -5080 -1249.5  -5080 1249.5))
+      (outline (path signal 51  5080 1249.5  5080 -1249.5))
+      (outline (path signal 51  5080 -1249.5  -5080 -1249.5))
+      (pin Rect[A]Pad_1699.500000x1699.500000_um 1 -3810 0)
+      (pin Round[A]Pad_1699.500000_um 2 -1270 0)
+      (pin Round[A]Pad_1699.500000_um 3 1270 0)
+      (pin Round[A]Pad_1699.500000_um 4 3810 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::3"
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (pin Rect[T]Pad_806.500000x864.000000_um 1 -753.5 0)
+      (pin Rect[T]Pad_806.500000x864.000000_um 2 753.5 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_12P-P2.54-V-M-R2-C6-S2.54"
+      (outline (path signal 254  -7850 -2540  7850 -2540))
+      (outline (path signal 254  -7850 7  -5080 7))
+      (outline (path signal 254  -5080 7  -5080 -2540))
+      (outline (path signal 254  -7850 2540  -7850 -2540))
+      (outline (path signal 254  -7850 2540  7850 2540))
+      (outline (path signal 254  7850 2540  7850 -2540))
+      (outline (path signal 51  -7620 -2500  -7620 2500))
+      (outline (path signal 51  7620 -2500  -7620 -2500))
+      (outline (path signal 51  -7620 2500  7620 2500))
+      (outline (path signal 51  7620 2500  7620 -2500))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 -6350 -1270)
+      (pin Round[A]Pad_1700.000000_um 2 -6350 1270)
+      (pin Round[A]Pad_1700.000000_um 3 -3810 -1270)
+      (pin Round[A]Pad_1700.000000_um 4 -3810 1270)
+      (pin Round[A]Pad_1700.000000_um 5 -1270 -1270)
+      (pin Round[A]Pad_1700.000000_um 6 -1270 1270)
+      (pin Round[A]Pad_1700.000000_um 7 1270 -1270)
+      (pin Round[A]Pad_1700.000000_um 8 1270 1270)
+      (pin Round[A]Pad_1700.000000_um 9 3810 -1270)
+      (pin Round[A]Pad_1700.000000_um 10 3810 1270)
+      (pin Round[A]Pad_1700.000000_um 11 6350 -1270)
+      (pin Round[A]Pad_1700.000000_um 12 6350 1270)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:LED0603-RD::1"
+      (outline (path signal 150  220.5 -323.5  210.5 -323.5))
+      (outline (path signal 150  220.5 6.5  -119.5 6.5))
+      (outline (path signal 150  220.5 346.5  -119.5 6.5))
+      (outline (path signal 150  220.5 356.5  220.5 -323.5))
+      (outline (path signal 150  220.5 356.5  220.5 346.5))
+      (outline (path signal 150  210.5 -323.5  -119.5 6.5))
+      (outline (path signal 51  800.5 -400  -799.5 -400))
+      (outline (path signal 51  800.5 400  800.5 -400))
+      (outline (path signal 51  -799.5 -400  -799.5 400))
+      (outline (path signal 51  -799.5 400  800.5 400))
+      (pin Rect[T]Pad_800.000000x800.000000_um (rotate 90) 1 -799.5 -3.5)
+      (pin Rect[T]Pad_800.000000x800.000000_um (rotate 90) 2 799.5 3.5)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:FC-135R_L3.2-W1.5"
+      (outline (path signal 254  508 -762  -508 -762))
+      (outline (path signal 254  -508 762  508 762))
+      (outline (path signal 51  1750 -900  -1750 -900))
+      (outline (path signal 51  1750 900  1750 -900))
+      (outline (path signal 51  -1750 -900  -1750 900))
+      (outline (path signal 51  -1750 900  1750 900))
+      (pin Rect[T]Pad_1800.000000x1000.000000_um (rotate 90) 1 -1250 0)
+      (pin Rect[T]Pad_1800.000000x1000.000000_um (rotate 90) 2 1250 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:LQFP-48_L7.0-W7.0-P0.50-LS9.0-BL"
+      (outline (path signal 200  -3327.5 -3314.5  -3327.5 3340))
+      (outline (path signal 200  3302 -3314.5  -3327.5 -3314.5))
+      (outline (path signal 200  -3327.5 3340  -2565.5 3340))
+      (outline (path signal 200  -2895.5 3340  3302 3340))
+      (outline (path signal 200  3302 3340  3302 -3314.5))
+      (outline (path signal 254  -2499.44 -2709.44  -2459.07 -2773.69  -2450.57 -2849.09
+            -2475.63 -2920.71  -2529.29 -2974.37  -2600.91 -2999.43  -2676.31 -2990.93
+            -2740.56 -2950.56  -2780.93 -2886.31  -2789.43 -2810.91  -2764.37 -2739.29
+            -2710.71 -2685.63  -2639.09 -2660.57  -2563.69 -2669.07  -2499.44 -2709.44))
+      (outline (path signal 51  -3500 -3500  -3500 3500))
+      (outline (path signal 51  -3500 3500  3500 3500))
+      (outline (path signal 51  3500 -3500  -3500 -3500))
+      (outline (path signal 51  3500 3500  3500 -3500))
+      (pin Oval[T]Pad_270.000000x1500.000000_um 1 -2750 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 2 -2250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 3 -1750 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 4 -1250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 5 -750 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 6 -250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 7 250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 8 750 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 9 1250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 10 1750 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 11 2250 -4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 12 2750 -4250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 13 4250 -2750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 14 4250 -2250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 15 4250 -1750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 16 4250 -1250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 17 4250 -750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 18 4250 -250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 19 4250 250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 20 4250 750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 21 4250 1250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 22 4250 1750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 23 4250 2250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 24 4250 2750)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 25 2750 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 26 2250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 27 1750 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 28 1250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 29 750 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 30 250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 31 -250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 32 -750 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 33 -1250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 34 -1750 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 35 -2250 4250)
+      (pin Oval[T]Pad_270.000000x1500.000000_um 36 -2750 4250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 37 -4250 2750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 38 -4250 2250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 39 -4250 1750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 40 -4250 1250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 41 -4250 750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 42 -4250 250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 43 -4250 -250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 44 -4250 -750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 45 -4250 -1250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 46 -4250 -1750)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 47 -4250 -2250)
+      (pin Oval[T]Pad_1500.000000x270.000000_um 48 -4250 -2750)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:C0603::4"
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  -800 400  800 400))
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  800 400  800 -400))
+      (pin Rect[T]Pad_800.000000x900.000000_um 1 -700 0)
+      (pin Rect[T]Pad_800.000000x900.000000_um 2 700 0)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:HDR-TH_18P-P2.54-V-F-R2-C9-S2.54-1"
+      (outline (path signal 203  -11430 -2540  -11430 2540))
+      (outline (path signal 203  11430 -2540  -11430 -2540))
+      (outline (path signal 203  -11430 2540  11430 2540))
+      (outline (path signal 203  11430 2540  11430 -2540))
+      (outline (path signal 51  -11531.5 -2641.5  -11531.5 2641.5))
+      (outline (path signal 51  11531.5 -2641.5  -11531.5 -2641.5))
+      (outline (path signal 51  -11531.5 2641.5  11531.5 2641.5))
+      (outline (path signal 51  11531.5 2641.5  11531.5 -2641.5))
+      (pin Rect[A]Pad_1575.000000x1700.000000_um 1 -10160 -1270)
+      (pin Round[A]Pad_1700.000000_um 2 -10160 1270)
+      (pin Round[A]Pad_1700.000000_um 3 -7620 -1270)
+      (pin Round[A]Pad_1700.000000_um 4 -7620 1270)
+      (pin Round[A]Pad_1700.000000_um 5 -5080 -1270)
+      (pin Round[A]Pad_1700.000000_um 6 -5080 1270)
+      (pin Round[A]Pad_1700.000000_um 7 -2540 -1270)
+      (pin Round[A]Pad_1700.000000_um 8 -2540 1270)
+      (pin Round[A]Pad_1700.000000_um 9 0 -1270)
+      (pin Round[A]Pad_1700.000000_um 10 0 1270)
+      (pin Round[A]Pad_1700.000000_um 11 2540 -1270)
+      (pin Round[A]Pad_1700.000000_um 12 2540 1270)
+      (pin Round[A]Pad_1700.000000_um 13 5080 -1270)
+      (pin Round[A]Pad_1700.000000_um 14 5080 1270)
+      (pin Round[A]Pad_1700.000000_um 15 7620 -1270)
+      (pin Round[A]Pad_1700.000000_um 16 7620 1270)
+      (pin Round[A]Pad_1700.000000_um 17 10160 -1270)
+      (pin Round[A]Pad_1700.000000_um 18 10160 1270)
+    )
+    (image "ProDoc_PCB_STM32F103C8T6_2025-04-17:R0603::4"
+      (outline (path signal 152.5  1385 -660.5  1385 660.5))
+      (outline (path signal 152.5  1385 660.5  426 660.5))
+      (outline (path signal 152.5  426 -660.5  1385 -660.5))
+      (outline (path signal 152.5  -426 -660.5  -1385 -660.5))
+      (outline (path signal 152.5  -1385 -660.5  -1385 660.5))
+      (outline (path signal 152.5  -1385 660.5  -426 660.5))
+      (outline (path signal 51  800 -400  -800 -400))
+      (outline (path signal 51  800 400  800 -400))
+      (outline (path signal 51  -800 -400  -800 400))
+      (outline (path signal 51  -800 400  800 400))
+      (pin Rect[T]Pad_806.500000x864.000000_um 1 -753.5 0)
+      (pin Rect[T]Pad_806.500000x864.000000_um 2 753.5 0)
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle "Top Layer" 1600))
+      (shape (circle GND 1600))
+      (shape (circle POWER 1600))
+      (shape (circle "Bottom Layer" 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1699.500000_um
+      (shape (circle "Top Layer" 1699.5))
+      (shape (circle GND 1699.5))
+      (shape (circle POWER 1699.5))
+      (shape (circle "Bottom Layer" 1699.5))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle "Top Layer" 1700))
+      (shape (circle GND 1700))
+      (shape (circle POWER 1700))
+      (shape (circle "Bottom Layer" 1700))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1100.000000x1900.000000_um
+      (shape (path "Top Layer" 1100  0 -400  0 400))
+      (shape (path GND 1100  0 -400  0 400))
+      (shape (path POWER 1100  0 -400  0 400))
+      (shape (path "Bottom Layer" 1100  0 -400  0 400))
+      (attach off)
+    )
+    (padstack Oval[T]Pad_1500.000000x270.000000_um
+      (shape (path "Top Layer" 270  -615 0  615 0))
+      (attach off)
+    )
+    (padstack Oval[T]Pad_270.000000x1500.000000_um
+      (shape (path "Top Layer" 270  0 -615  0 615))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2340.000000x3600.000000_um
+      (shape (rect "Top Layer" -1170 -1800 1170 1800))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2500.000000x1100.000000_um
+      (shape (rect "Top Layer" -1250 -550 1250 550))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_5500.000000x2000.000000_um
+      (shape (rect "Top Layer" -2750 -1000 2750 1000))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_700.000000x1000.000000_um
+      (shape (rect "Top Layer" -350 -500 350 500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_800.000000x800.000000_um
+      (shape (rect "Top Layer" -400 -400 400 400))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_800.000000x900.000000_um
+      (shape (rect "Top Layer" -400 -450 400 450))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_800.000000x1000.000000_um
+      (shape (rect "Top Layer" -400 -500 400 500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_806.500000x864.000000_um
+      (shape (rect "Top Layer" -403.25 -432 403.25 432))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1230.000000x1360.000000_um
+      (shape (rect "Top Layer" -615 -680 615 680))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1575.000000x1700.000000_um
+      (shape (rect "Top Layer" -787.5 -850 787.5 850))
+      (shape (rect GND -787.5 -850 787.5 850))
+      (shape (rect POWER -787.5 -850 787.5 850))
+      (shape (rect "Bottom Layer" -787.5 -850 787.5 850))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1699.500000x1699.500000_um
+      (shape (rect "Top Layer" -849.75 -849.75 849.75 849.75))
+      (shape (rect GND -849.75 -849.75 849.75 849.75))
+      (shape (rect POWER -849.75 -849.75 849.75 849.75))
+      (shape (rect "Bottom Layer" -849.75 -849.75 849.75 849.75))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1600.000000_um
+      (shape (rect "Top Layer" -850 -800 850 800))
+      (shape (rect GND -850 -800 850 800))
+      (shape (rect POWER -850 -800 850 800))
+      (shape (rect "Bottom Layer" -850 -800 850 800))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect "Top Layer" -850 -850 850 850))
+      (shape (rect GND -850 -850 850 850))
+      (shape (rect POWER -850 -850 850 850))
+      (shape (rect "Bottom Layer" -850 -850 850 850))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1800.000000x1000.000000_um
+      (shape (rect "Top Layer" -900 -500 900 500))
+      (attach off)
+    )
+    (padstack "Via[0-3]_600:300_um"
+      (shape (circle "Top Layer" 600))
+      (shape (circle GND 600))
+      (shape (circle POWER 600))
+      (shape (circle "Bottom Layer" 600))
+      (attach off)
+    )
+  )
+  (network
+    (net PA6
+      (pins STM32F103C8T6-16 H6-15)
+    )
+    (net PA5
+      (pins STM32F103C8T6-15 H6-16)
+    )
+    (net PB0
+      (pins STM32F103C8T6-18 H6-13)
+    )
+    (net PA7
+      (pins STM32F103C8T6-17 H6-14)
+    )
+    (net PB10
+      (pins STM32F103C8T6-21 H6-11)
+    )
+    (net PB1
+      (pins STM32F103C8T6-19 H6-12)
+    )
+    (net PB12
+      (pins STM32F103C8T6-25 H6-9)
+    )
+    (net PB11
+      (pins STM32F103C8T6-22 H6-10)
+    )
+    (net PB14
+      (pins STM32F103C8T6-27 H6-7)
+    )
+    (net PB13
+      (pins STM32F103C8T6-26 H6-8)
+    )
+    (net PA8
+      (pins STM32F103C8T6-29 H6-5)
+    )
+    (net PB15
+      (pins STM32F103C8T6-28 H6-6)
+    )
+    (net PA10
+      (pins STM32F103C8T6-31 H6-3)
+    )
+    (net PA9
+      (pins STM32F103C8T6-30 H6-4)
+    )
+    (net PA12
+      (pins STM32F103C8T6-33 H6-1)
+    )
+    (net PA11
+      (pins STM32F103C8T6-32 H6-2)
+    )
+    (net PA4
+      (pins STM32F103C8T6-14 H6-17)
+    )
+    (net PA3
+      (pins STM32F103C8T6-13 H6-18)
+    )
+    (net PA2
+      (pins H8-12 STM32F103C8T6-12)
+    )
+    (net PA1
+      (pins H8-11 STM32F103C8T6-11)
+    )
+    (net PA0
+      (pins H8-10 STM32F103C8T6-10)
+    )
+    (net PC13
+      (pins H8-9 LED2-1 STM32F103C8T6-2)
+    )
+    (net PB9
+      (pins H8-8 STM32F103C8T6-46)
+    )
+    (net PB8
+      (pins H8-7 STM32F103C8T6-45)
+    )
+    (net PB7
+      (pins H8-6 STM32F103C8T6-43)
+    )
+    (net PB6
+      (pins H8-5 STM32F103C8T6-42)
+    )
+    (net PB5
+      (pins H8-4 STM32F103C8T6-41)
+    )
+    (net PB4
+      (pins H8-3 STM32F103C8T6-40)
+    )
+    (net PB3
+      (pins H8-2 STM32F103C8T6-39)
+    )
+    (net PA15
+      (pins H8-1 STM32F103C8T6-38)
+    )
+    (net OSC32_OUT
+      (pins X4-1 C11-1 STM32F103C8T6-4)
+    )
+    (net OSC32_IN
+      (pins C10-1 X4-2 STM32F103C8T6-3)
+    )
+    (net $1N4997
+      (pins R5-2 LED2-2)
+    )
+    (net NRST
+      (pins C9-2 RST-2 R4-1 STM32F103C8T6-7)
+    )
+    (net SWCLK
+      (pins H1-2 STM32F103C8T6-37)
+    )
+    (net SWDIO
+      (pins H1-3 STM32F103C8T6-34)
+    )
+    (net OSC_IN
+      (pins X3-2 C15-2 STM32F103C8T6-5 R17-2)
+    )
+    (net OSC_OUT
+      (pins X3-1 C14-2 STM32F103C8T6-6 R17-1)
+    )
+    (net BOOT1
+      (pins R6-1 STM32F103C8T6-20)
+    )
+    (net BOOT0
+      (pins R7-2 STM32F103C8T6-44)
+    )
+    (net $1N14511
+      (pins H5-3 R6-2)
+    )
+    (net $1N14539
+      (pins H5-4 R7-1)
+    )
+    (net $1N15388
+      (pins R19-1 USB1-A5)
+    )
+    (net $1N15313
+      (pins R18-1 USB1-B5)
+    )
+    (net $1N17931
+      (pins 电源指示灯-2 R20-2)
+    )
+    (class kicad_default $1N14511 $1N14539 $1N15313 $1N15388 $1N17931 $1N4997
+      3V3 5V BOOT0 BOOT1 GND NRST OSC32_IN OSC32_OUT OSC_IN OSC_OUT PA0 PA1
+      PA10 PA11 PA12 PA15 PA2 PA3 PA4 PA5 PA6 PA7 PA8 PA9 PB0 PB1 PB10 PB11
+      PB12 PB13 PB14 PB15 PB3 PB4 PB5 PB6 PB7 PB8 PB9 PC13 SWCLK SWDIO
+      (circuit
+        (use_via "Via[0-3]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
