@@ -89,8 +89,7 @@ Each evaluation command prints a JSON summary containing wirelength (`wirelength
 
 ## License
 
-- **Scripts and documentation** in this repository are released under the [MIT License](LICENSE).
-- **Preprocessed PCB files** in `boards/` originate from public EDA benchmarks (`PCBBenchmarks`, ASP-DAC 2021) and open-source hardware repositories, and are redistributed solely for non-commercial academic benchmarking and reproducible research. Copyright holders who wish to adjust attribution or request removal of any board may open an issue or contact `caojianhao@nudt.edu.cn`.
+This repository's scripts and documentation are released under the [MIT License](LICENSE).
 
 ## Citation
 
